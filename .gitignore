@@ -7,3 +7,4 @@ database/*.db
 data/processed/
 data/raw/
 *.pbix
+notebooks/scratch.ipynb
