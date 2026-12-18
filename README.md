@@ -24,6 +24,20 @@ Order lines with discounts above 20% lost money in this dataset:
 
 This is an association, not proof that discounts cause the losses.
 
+## Dashboard
+Built in Power BI from the cleaned Superstore data.
+
+![Power BI sales analysis page](reports/dashboard_sales_analysis.png)
+![Power BI executive summary](reports/dashboard_executive_summary.png)
+
+## Example question
+**Question:** Which region has the lowest profit margin?
+
+The assistant sent the question to the SQL route, generated a query, ran it read-only and returned **Central at 7.92%**. The generated SQL is shown in the app so the answer can be checked.
+
+![Assistant answering a question](reports/assistant_answer.png)
+![Profit by discount band](reports/profit_by_discount_band.png)
+
 
 ## More findings from the analysis
 - Central had the lowest profit margin (7.92%) and the highest average discount (24%)
